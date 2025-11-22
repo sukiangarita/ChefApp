@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">chefapp</string>
+    <string name="meal_image">Imagen de la receta</string>
+</resources>
+
